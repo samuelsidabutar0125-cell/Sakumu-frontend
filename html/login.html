@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+    <div class="container">
+        <img src="../assets/image/logo-emas.png" alt="Logo_sakumu" class="logo">
+        <h2>Selamat Datang Kembali!</h2>
+
+        <form method="post" action="#" id="formLogin">
+            <label for="email">Email</label>
+            <div class="kotak-input">
+                <input type="email" name="email" id="email" placeholder="Masukkan email Anda" required>
+            </div>
+
+            <label for="password">Password</label>
+            <div class="kotak-input">
+                <input type="password" name="password" id="password" placeholder="Kata Sandi" required>
+                <img src="../assets/icon/Mata.png" alt="Lihat password" id="iconMata" class="mata">
+            </div>
+
+            <a href="../html/lupa_password.html" class="lupa">Lupa Password?</a>
+
+            <input type="submit" value="Masuk">
+        </form>
+
+        <p class="teks-bawah">Belum Punya Akun? <a href="../html/daftar_akun.html">Daftar akun</a></p>
+    </div>
+
+    <script src="../js/login.js"></script>
+</body>
+</html>

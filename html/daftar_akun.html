@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Akun</title>
+    <link rel="stylesheet" href="../css/daftar_akun.css">
+</head>
+<body>
+    <div class="container">
+        <img src="../assets/image/logo-ori.png" alt="Logo_sakumu" class="logo">
+        <h2>Buat Akun Baru</h2>
+        <p class="subjudul">Mulai Kelola Keuanganmu dengan mudah</p>
+
+        <form method="post" action="#" id="formDaftar">
+            <label for="nama">Nama Lengkap Pengguna</label>
+            <div class="kotak-input">
+                <input type="text" name="nama" id="nama" placeholder="Masukkan Nama Lengkap Anda" required>
+            </div>
+
+            <label for="email">Email Aktif</label>
+            <div class="kotak-input">
+                <input type="email" name="email" id="email" placeholder="Email Yang Aktif dan Valid" required>
+            </div>
+
+            <label for="password">Kata Sandi</label>
+            <div class="kotak-input">
+                <input type="password" name="password" id="password" placeholder="Min.8 Karakter, gunakan simbol" minlength="8" required>
+                <img src="../assets/icon/Mata.png" alt="Lihat password" id="iconMata" class="mata">
+            </div>
+
+            <input type="submit" value="Daftar Sekarang">
+        </form>
+
+        <p class="teks-bawah">Sudah Punya Akun? <a href="../html/login.html">Masuk</a></p>
+    </div>
+
+    <script src="../js/daftar_akun.js"></script>
+</body>
+</html>

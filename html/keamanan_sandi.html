@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keamanan & Sandi - Sakumu</title>
+    <link rel="stylesheet" href="../css/keamanan_sandi.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Keamanan & Sandi</h1>
+
+        <form class="data" id="formSandi" novalidate>
+            <div class="kartu">
+                <div class="kolom">
+                    <label for="sandiLama">Kata Sandi Saat Ini</label>
+                    <input type="password" id="sandiLama" autocomplete="current-password">
+                </div>
+                <button type="button" class="mata" data-target="sandiLama">
+                    <img src="../assets/icon/Mata.png" alt="Tampilkan sandi">
+                </button>
+            </div>
+
+            <div class="kartu">
+                <div class="kolom">
+                    <label for="sandiBaru">Kata Sandi Baru</label>
+                    <input type="password" id="sandiBaru" autocomplete="new-password">
+                </div>
+                <button type="button" class="mata" data-target="sandiBaru">
+                    <img src="../assets/icon/Mata.png" alt="Tampilkan sandi">
+                </button>
+            </div>
+
+            <div class="kartu">
+                <div class="kolom">
+                    <label for="sandiKonfirmasi">Konfirmasi sandi baru</label>
+                    <input type="password" id="sandiKonfirmasi" autocomplete="new-password">
+                </div>
+                <button type="button" class="mata" data-target="sandiKonfirmasi">
+                    <img src="../assets/icon/Mata.png" alt="Tampilkan sandi">
+                </button>
+            </div>
+
+            <p class="pesan" id="pesan"></p>
+
+            <button type="submit" class="tombol" id="tombolSimpan">Simpan Kata Sandi Baru</button>
+        </form>
+    </div>
+
+    <script src="../js/keamanan_sandi.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Pribadi - Sakumu</title>
+    <link rel="stylesheet" href="../css/data_pribadi.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Data Pribadi</h1>
+
+        <div class="foto">
+            <button type="button" id="tombolFoto" class="tombol-foto">
+                <span class="bingkai-avatar">
+                    <img alt="Foto profil" id="gambarAvatar" class="avatar sembunyi">
+                </span>
+            </button>
+            <button type="button" id="tombolUbahFoto" class="ubah-foto">
+                <img src="../assets/icon/kamera.png" alt="Kamera">
+                <span>Ubah Foto</span>
+            </button>
+        </div>
+
+        <div class="data">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" readonly>
+
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" readonly>
+
+            <a href="../html/profil.html" class="tombol">Kembali</a>
+        </div>
+    </div>
+
+    <div class="popup" id="popup">
+        <div class="kotak-popup">
+            <h2>Ubah Foto Profil</h2>
+            <h3>Gunakan Avatar Bawaan</h3>
+
+            <div class="pilihan-avatar">
+                <button type="button" class="tombol-avatar" data-avatar="../assets/image/Avatar1.png">
+                    <img src="../assets/image/Avatar1.png" alt="Avatar 1">
+                </button>
+                <button type="button" class="tombol-avatar" data-avatar="../assets/image/Avatar2.png">
+                    <img src="../assets/image/Avatar2.png" alt="Avatar 2">
+                </button>
+                <button type="button" class="tombol-avatar" data-avatar="../assets/image/Avatar3.png">
+                    <img src="../assets/image/Avatar3.png" alt="Avatar 3">
+                </button>
+                <button type="button" class="tombol-avatar" data-avatar="../assets/image/Avatar4.png">
+                    <img src="../assets/image/Avatar4.png" alt="Avatar 4">
+                </button>
+            </div>
+
+            <button type="button" id="tombolSimpan" class="tombol-simpan">Simpan</button>
+        </div>
+    </div>
+
+    <script src="../js/data_pribadi.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #E3F4FC;
+    color: #0D2C4D;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 40px;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.auth {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn-login {
+    background-color: #ffffff;
+    color: #0E3E66;
+}
+
+.btn-daftar {
+    background-color: #0E3E66;
+    color: #ffffff;
+}
+
+.Onboarding {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.Judul_kiri {
+    width: 60%;
+    margin-top: -60px;
+}
+
+.Judul_kiri h1 {
+    font-size: 35px;
+    color: #092642;
+    margin-bottom: 15px;
+    max-width: 500px;
+}
+
+.Judul_kiri p {
+    font-size: 16px;
+    color: #546E7A;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    max-width: 540px;
+}
+
+.Judul_kiri img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+}
+
+.Slider {
+    width: 340px;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    touch-action: pan-y;
+    user-select: none;
+    cursor: grab;
+}
+
+.Slider.menggeser {
+    cursor: grabbing;
+}
+
+.Slides {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.Slides.menggeser {
+    transition: none;
+}
+
+.Slide img {
+    -webkit-user-drag: none;
+}
+
+.Slide {
+    min-width: 100%;
+    padding: 30px 25px 15px;
+    text-align: center;
+}
+
+.Slide img {
+    width: 200px;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.Slide h3 {
+    text-align: left;
+    font-size: 18px;
+    color: #092642;
+    margin-bottom: 10px;
+}
+
+.Slide p {
+    text-align: left;
+    font-size: 14px;
+    color: #37474F;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.titik-titik {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-bottom: 25px;
+}
+
+.titik {
+    width: 15px;
+    height: 15px;
+    background-color: #c5ccd3;
+    border-radius: 50%;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.titik.active {
+    background-color: #111111;
+    transform: scale(1.2);
+}

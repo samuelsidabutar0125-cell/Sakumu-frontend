@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Transaksi - Sakumu</title>
+    <link rel="stylesheet" href="../css/riwayat.css">
+</head>
+<body>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="sidebar" id="sidebar">
+        <h2>Sidebar Navigation</h2>
+        <a href="beranda.html" class="menu">
+            <img src="../assets/icon/beranda.png" alt="Beranda">
+            <span>Beranda</span>
+        </a>
+        <a href="analisis.html" class="menu">
+            <img src="../assets/icon/analisis.png" alt="Analisis">
+            <span>Analisis</span>
+        </a>
+        <a href="kategori.html" class="menu">
+            <img src="../assets/icon/kategori.png" alt="Kategori">
+            <span>Kategori</span>
+        </a>
+        <a href="riwayat.html" class="menu aktif">
+            <img src="../assets/icon/riwayat.png" alt="Riwayat">
+            <span>Riwayat</span>
+        </a>
+        <a href="profil.html" class="menu">
+            <img src="../assets/icon/profil.png" alt="Profil">
+            <span>Profil</span>
+        </a>
+        <a href="login.html" class="menu keluar" id="tombolKeluar">
+            <img src="../assets/icon/keluar.png" alt="Keluar">
+            <span>Keluar</span>
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="atas">
+            <button type="button" id="tombolMenu" class="tombol-ikon">
+                <img src="../assets/icon/menu_sidebar.png" alt="Menu">
+            </button>
+
+            <div class="pilih-bulan">
+                <label for="pilihBulan">Bulan :</label>
+                <select id="pilihBulan"></select>
+            </div>
+        </div>
+
+        <h1>Riwayat Transaksi</h1>
+
+        <div id="daftarRiwayat"></div>
+    </div>
+
+    <script src="../js/penyimpanan.js"></script>
+    <script src="../js/riwayat.js"></script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dff0ff;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 4%;
+}
+
+.atas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.tombol-ikon {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.tombol-ikon img {
+    width: 34px;
+    height: 34px;
+}
+
+.judul {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #0f172a;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.tombol-rentang {
+    min-width: 150px;
+    padding: 10px 16px;
+    border: none;
+    background-color: #0b4a82;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.latar-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 30;
+}
+
+.latar-popup.tampil {
+    display: flex;
+}
+
+.popup {
+    width: 340px;
+    max-width: 100%;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+.judul-popup {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.baris-pilihan {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.kolom-pilihan {
+    flex: 1;
+    min-width: 0;
+}
+
+.kolom-pilihan label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.kolom-pilihan select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #999999;
+    background-color: white;
+    font-size: 15px;
+}
+
+.aksi-popup {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.tombol-terapkan,
+.tombol-batal {
+    padding: 8px 24px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.tombol-terapkan {
+    background-color: #0b4a82;
+    color: white;
+}
+
+.tombol-batal {
+    background-color: #dff0ff;
+    color: #111111;
+}
+
+.panel {
+    margin-top: 15px;
+    padding: 24px 20px 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.label {
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.kartu-total {
+    padding: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.kartu-total p {
+    font-size: 17px;
+}
+
+.kartu-total h3 {
+    font-size: 40px;
+    font-weight: normal;
+    word-break: break-word;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    padding: 10px;
+    background-color: #dff0ff;
+    vertical-align: middle;
+    font-weight: normal;
+    font-size: 17px;
+}
+
+th:first-child {
+    text-align: left;
+}
+
+th:last-child {
+    text-align: right;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #cccccc;
+    font-size: 17px;
+    vertical-align: middle;
+}
+
+td:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.sel-kategori {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sel-kategori img {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+}
+
+.sel-kategori .peringatan {
+    width: 24px;
+    height: 24px;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 10;
+}
+
+.overlay.tampil {
+    display: block;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -320px;
+    width: 280px;
+    max-width: 85%;
+    height: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 15px;
+    background-color: white;
+    transition: left 0.3s;
+    z-index: 20;
+}
+
+.sidebar.buka {
+    left: 0;
+}
+
+.sidebar h2 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px;
+    margin-bottom: 12px;
+    background-color: white;
+    color: #111111;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.3);
+}
+
+.menu img {
+    width: 28px;
+    height: 28px;
+}
+
+.menu.aktif {
+    background-color: #0b4a82;
+    color: white;
+}
+
+.menu.aktif img {
+    filter: invert(1);
+}
+
+.menu.keluar {
+    margin-top: auto;
+    box-shadow: none;
+}
+
+@media (min-width: 1200px) {
+    .container {
+        padding: 30px 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .judul {
+        font-size: 20px;
+    }
+
+    .tombol-rentang {
+        min-width: 0;
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .kartu-total h3 {
+        font-size: 32px;
+    }
+
+    th, td {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+
+    .atas {
+        flex-wrap: wrap;
+    }
+
+    .judul {
+        order: 3;
+        text-align: center;
+        flex-basis: 100%;
+        font-size: 18px;
+        margin-top: 8px;
+    }
+
+    .tombol-rentang {
+        font-size: 12px;
+    }
+
+    .baris-pilihan {
+        flex-direction: column;
+    }
+
+    .panel {
+        padding: 12px;
+    }
+
+    .label {
+        font-size: 15px;
+    }
+
+    .kartu-total p {
+        font-size: 14px;
+    }
+
+    .kartu-total h3 {
+        font-size: 26px;
+    }
+
+    th, td {
+        font-size: 13px;
+        padding: 8px 4px;
+    }
+
+    .sel-kategori {
+        gap: 6px;
+    }
+
+    .sel-kategori img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .menu {
+        font-size: 18px;
+    }
+}
+
+@media (max-height: 500px) {
+    .sidebar h2 {
+        margin-bottom: 10px;
+    }
+
+    .menu {
+        padding: 8px 14px;
+        margin-bottom: 6px;
+    }
+}

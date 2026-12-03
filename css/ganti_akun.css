@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dff0ff;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 4%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    color: #111111;
+    margin-bottom: 50px;
+}
+
+.daftar-akun {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    width: 100%;
+    min-height: 120px;
+}
+
+.akun {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    padding: 12px 18px;
+    border: none;
+    background-color: white;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.akun:hover {
+    background-color: #f1f8ff;
+}
+
+.akun img {
+    width: 70px;
+    height: 70px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.info .nama {
+    font-size: 22px;
+    font-weight: bold;
+    color: #111111;
+    overflow-wrap: anywhere;
+}
+
+.info .email {
+    font-size: 18px;
+    font-weight: bold;
+    color: #111111;
+    overflow-wrap: anywhere;
+}
+
+.aksi {
+    width: 70%;
+    margin: 60px auto 0;
+}
+
+.akun-lain {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 16px;
+    background-color: white;
+    color: #111111;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.akun-lain:hover {
+    background-color: #f1f8ff;
+}
+
+.akun-lain img {
+    width: 32px;
+    height: 32px;
+}
+
+.keluar {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    background-color: #8b1c1c;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.keluar:hover {
+    background-color: #701515;
+}
+
+@media (min-width: 1200px) {
+    .container {
+        padding: 30px 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+
+    .aksi {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .daftar-akun {
+        gap: 20px;
+    }
+
+    .akun {
+        gap: 15px;
+        padding: 10px 12px;
+    }
+
+    .akun img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .info .nama {
+        font-size: 18px;
+    }
+
+    .info .email {
+        font-size: 15px;
+    }
+
+    .aksi {
+        width: 100%;
+        margin-top: 40px;
+    }
+
+    .akun-lain,
+    .keluar {
+        font-size: 17px;
+    }
+}
+.akun .tanpa-foto {
+    width: 70px;
+    height: 70px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #d9e2ec;
+}
+
+@media (max-width: 600px) {
+    .akun .tanpa-foto {
+        width: 56px;
+        height: 56px;
+    }
+}

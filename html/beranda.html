@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Sakumu</title>
+    <link rel="stylesheet" href="../css/beranda.css">
+</head>
+<body>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="sidebar" id="sidebar">
+        <h2>Sidebar Navigation</h2>
+        <a href="beranda.html" class="menu aktif">
+            <img src="../assets/icon/beranda.png" alt="Beranda">
+            <span>Beranda</span>
+        </a>
+        <a href="analisis.html" class="menu">
+            <img src="../assets/icon/analisis.png" alt="Analisis">
+            <span>Analisis</span>
+        </a>
+        <a href="kategori.html" class="menu">
+            <img src="../assets/icon/kategori.png" alt="Kategori">
+            <span>Kategori</span>
+        </a>
+        <a href="riwayat.html" class="menu">
+            <img src="../assets/icon/riwayat.png" alt="Riwayat">
+            <span>Riwayat</span>
+        </a>
+        <a href="profil.html" class="menu">
+            <img src="../assets/icon/profil.png" alt="Profil">
+            <span>Profil</span>
+        </a>
+        <a href="login.html" class="menu keluar" id="tombolKeluar">
+            <img src="../assets/icon/keluar.png" alt="Keluar">
+            <span>Keluar</span>
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="atas">
+            <button type="button" id="tombolMenu" class="tombol-ikon">
+                <img src="../assets/icon/menu_sidebar.png" alt="Menu">
+            </button>
+            <button type="button" id="tombolLonceng" class="tombol-ikon">
+                <img src="../assets/icon/lonceng_nontifikasi.png" alt="Notifikasi">
+            </button>
+        </div>
+
+        <div class="panel-notifikasi" id="panelNotifikasi">
+            <h3>Notifikasi</h3>
+            <ul id="daftarNotifikasi"></ul>
+        </div>
+
+        <h1>Halo, <span id="nama_lengkap">Nama/email</span>!</h1>
+        <p id="tanggal" class="tanggal"></p>
+
+        <h2 class="judul-bagian">Ringkasan Saldo</h2>
+        <div class="ringkasan">
+            <div class="kartu putih">
+                <img src="../assets/image/dompet_senang.png" alt="Dompet" id="gambarDompet">
+                <div>
+                    <p>Total Saldo Saat Ini</p>
+                    <h3 id="totalSaldo">RP 0</h3>
+                </div>
+            </div>
+
+            <div class="kartu hijau">
+                <img src="../assets/image/pemasukan.png" alt="Pemasukan">
+                <div>
+                    <p>Total Pemasukan Bulan ini</p>
+                    <h3 id="totalPemasukan">RP 0</h3>
+                </div>
+            </div>
+
+            <div class="kartu merah">
+                <img src="../assets/image/pengeluaran.png" alt="Pengeluaran">
+                <div>
+                    <p>Total Pengeluaran Bulan ini</p>
+                    <h3 id="totalPengeluaran">RP 0</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="riwayat">
+            <h2>
+                <img src="../assets/icon/icon_tambah.png" alt="Riwayat">
+                Riwayat Transaksi Terakhir
+            </h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tanggal</th>
+                        <th>Keterangan</th>
+                        <th>Kategori</th>
+                        <th>Nominal</th>
+                    </tr>
+                </thead>
+                <tbody id="isiTabel"></tbody>
+            </table>
+
+            <a href="../html/riwayat.html" class="tombol-semua">
+                <span>Lihat Semua</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="popup" id="popup">
+        <div class="kotak-popup">
+            <img src="../assets/image/nontifikasi_penghargaan.png" alt="Notifikasi" id="gambarPopup">
+            <h2 id="judulPopup"></h2>
+            <p id="isiPopup"></p>
+            <button type="button" id="tombolTutup">Tutup</button>
+        </div>
+    </div>
+
+    <script src="../js/penyimpanan.js"></script>
+    <script src="../js/beranda.js"></script>
+</body>
+</html>

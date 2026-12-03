@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verifikasi Kode - Sakumu</title>
+    <link rel="stylesheet" href="../css/verifikasi_kode.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MASUKKAN KODE VERIFIKASI</h1>
+        <p class="deskripsi">Kode 6 digit sudah dikirim ke email anda kode berlaku selama 3 menit</p>
+
+        <form id="formKode" novalidate>
+            <div class="kode" id="kolomKode">
+                <input type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Digit 1">
+                <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+                <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+                <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+                <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 5">
+                <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 6">
+            </div>
+
+            <p class="pesan" id="pesan"></p>
+
+            <button type="submit" class="tombol" id="tombolVerifikasi">VERIFIKASI</button>
+
+            <p class="hitung" id="hitung">
+                <span id="teksHitung"></span>
+                <button type="button" class="kirim-ulang" id="tombolKirimUlang">Kirim ulang</button>
+            </p>
+
+            <p class="demo" id="demo"></p>
+        </form>
+
+        <p class="teks-bawah"><a href="../html/lupa_password.html" class="tautan">Ganti Email</a></p>
+    </div>
+
+    <script src="../js/verifikasi_kode.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dff0ff;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 4%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    color: #111111;
+    margin-bottom: 45px;
+}
+
+.data {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.kartu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 14px;
+    padding: 14px 20px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.kolom {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+.kolom label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: #111111;
+}
+
+.kolom input {
+    width: 100%;
+    padding: 4px 0;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.mata {
+    flex-shrink: 0;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.mata img {
+    display: block;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.pesan {
+    min-height: 24px;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.pesan.galat {
+    color: #b91c1c;
+}
+
+.pesan.sukses {
+    color: #15803d;
+}
+
+.tombol {
+    display: block;
+    width: 45%;
+    margin: 30px auto 0;
+    padding: 16px;
+    border: none;
+    border-radius: 15px;
+    background-color: #1e3a8a;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.tombol:hover {
+    background-color: #162c6b;
+}
+
+.tombol:disabled {
+    background-color: #6b7fb8;
+    cursor: not-allowed;
+}
+
+@media (min-width: 1200px) {
+    .container {
+        padding: 30px 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+
+    .data {
+        width: 100%;
+    }
+
+    .tombol {
+        width: 70%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .kartu {
+        padding: 12px 14px;
+    }
+
+    .kolom label {
+        font-size: 16px;
+    }
+
+    .kolom input {
+        font-size: 18px;
+    }
+
+    .mata img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .tombol {
+        width: 100%;
+        font-size: 18px;
+    }
+}

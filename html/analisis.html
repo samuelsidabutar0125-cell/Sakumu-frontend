@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis - Sakumu</title>
+    <link rel="stylesheet" href="../css/analisis.css">
+</head>
+
+<body>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="sidebar" id="sidebar">
+        <h2>Sidebar Navigation</h2>
+        <a href="beranda.html" class="menu">
+            <img src="../assets/icon/beranda.png" alt="Beranda">
+            <span>Beranda</span>
+        </a>
+        <a href="analisis.html" class="menu aktif">
+            <img src="../assets/icon/analisis.png" alt="Analisis">
+            <span>Analisis</span>
+        </a>
+        <a href="kategori.html" class="menu">
+            <img src="../assets/icon/kategori.png" alt="Kategori">
+            <span>Kategori</span>
+        </a>
+        <a href="riwayat.html" class="menu">
+            <img src="../assets/icon/riwayat.png" alt="Riwayat">
+            <span>Riwayat</span>
+        </a>
+        <a href="profil.html" class="menu">
+            <img src="../assets/icon/profil.png" alt="Profil">
+            <span>Profil</span>
+        </a>
+        <a href="login.html" class="menu keluar" id="tombolKeluar">
+            <img src="../assets/icon/keluar.png" alt="Keluar">
+            <span>Keluar</span>
+        </a>
+    </div>
+
+    <div class="latar-popup" id="latarPopup">
+        <div class="popup">
+            <p class="judul-popup">Pilih Bulan dan Tahun</p>
+
+            <div class="baris-pilihan">
+                <div class="kolom-pilihan">
+                    <label for="pilihBulan">Bulan</label>
+                    <select id="pilihBulan"></select>
+                </div>
+                <div class="kolom-pilihan">
+                    <label for="pilihTahun">Tahun</label>
+                    <select id="pilihTahun"></select>
+                </div>
+            </div>
+
+            <div class="aksi-popup">
+                <button type="button" id="tombolBatal" class="tombol-batal">Batal</button>
+                <button type="button" id="tombolTerapkan" class="tombol-terapkan">Terapkan</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="atas">
+            <button type="button" id="tombolMenu" class="tombol-ikon">
+                <img src="../assets/icon/menu_sidebar.png" alt="Menu">
+            </button>
+
+            <button type="button" id="tombolRentang" class="tombol-rentang"></button>
+        </div>
+
+        <div class="panel">
+            <h1 class="judul">Analisis Keuangan</h1>
+
+            <div class="kartu-total">
+                <p>Total Pengeluaran Seluruh Kategori</p>
+                <h3 id="totalPengeluaran">Rp 0</h3>
+            </div>
+
+            <h2 class="label">Tabel Rincian Kategori</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kategori</th>
+                        <th>Nominal Pengeluaran</th>
+                    </tr>
+                </thead>
+                <tbody id="isiKategori"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="../js/penyimpanan.js"></script>
+    <script src="../js/analisis.js"></script>
+</body>
+
+</html>

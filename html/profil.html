@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - Sakumu</title>
+    <link rel="stylesheet" href="../css/profil.css">
+</head>
+<body>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="sidebar" id="sidebar">
+        <h2>Sidebar Navigation</h2>
+        <a href="../html/beranda.html" class="menu">
+            <img src="../assets/icon/beranda.png" alt="Beranda">
+            <span>Beranda</span>
+        </a>
+        <a href="../html/analisis.html" class="menu">
+            <img src="../assets/icon/analisis.png" alt="Analisis">
+            <span>Analisis</span>
+        </a>
+        <a href="../html/kategori.html" class="menu">
+            <img src="../assets/icon/kategori.png" alt="Kategori">
+            <span>Kategori</span>
+        </a>
+        <a href="../html/riwayat.html" class="menu">
+            <img src="../assets/icon/riwayat.png" alt="Riwayat">
+            <span>Riwayat</span>
+        </a>
+        <a href="../html/profil.html" class="menu aktif">
+            <img src="../assets/icon/profil.png" alt="Profil">
+            <span>Profil</span>
+        </a>
+        <a href="../html/login.html" class="menu keluar" id="tombolKeluar">
+            <img src="../assets/icon/keluar.png" alt="Keluar">
+            <span>Keluar</span>
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="atas">
+            <button type="button" id="tombolMenu" class="tombol-ikon">
+                <img src="../assets/icon/menu_sidebar.png" alt="Menu">
+            </button>
+        </div>
+
+        <div class="profil">
+            <div class="bingkai-avatar">
+                <img alt="Foto profil" class="avatar sembunyi" id="avatarProfil">
+            </div>
+            <h1 id="nama_lengkap">Nama_User</h1>
+        </div>
+
+        <div class="daftar-menu">
+            <a href="../html/data_pribadi.html" class="item">
+                <span class="bingkai-ikon">
+                    <img src="../assets/icon/profil.png" alt="Data Pribadi" class="ikon">
+                </span>
+                <span class="teks">
+                    <strong>Data Pribadi</strong>
+                </span>
+                <img src="../assets/icon/panah_kanan.png" alt="Panah" class="panah">
+            </a>
+
+            <a href="../html/ganti_akun.html" class="item" id="tombolGantiAkun">
+                <span class="bingkai-ikon">
+                    <img src="../assets/icon/ganti_akun.png" alt="Ganti Akun" class="ikon ikon-ganti">
+                </span>
+                <span class="teks">
+                    <strong>Ganti Akun</strong>
+                </span>
+                <img src="../assets/icon/panah_kanan.png" alt="Panah" class="panah">
+            </a>
+
+            <a href="keamanan_sandi.html" class="item">
+                <span class="bingkai-ikon">
+                    <img src="../assets/icon/keamanan_sandi.png" alt="Keamanan dan Sandi" class="ikon">
+                </span>
+                <span class="teks">
+                    <strong>Keamanan &amp; Sandi</strong>
+                </span>
+                <img src="../assets/icon/panah_kanan.png" alt="Panah" class="panah">
+            </a>
+
+            <a href="../html/masukan_saldo.html" class="item">
+                <span class="bingkai-ikon">
+                    <img src="../assets/icon/saldo.png" alt="Uang Saku" class="ikon">
+                </span>
+                <span class="teks">
+                    <strong>Atur Uang Saku Bulan Ini</strong>
+                    <small>Tentukan anggaran awal bulan Anda</small>
+                </span>
+                <img src="../assets/icon/panah_kanan.png" alt="Panah" class="panah">
+            </a>
+        </div>
+    </div>
+
+    <script src="../js/profil.js"></script>
+</body>
+</html>

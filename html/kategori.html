@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Transaksi - Sakumu</title>
+    <link rel="stylesheet" href="../css/kategori.css">
+</head>
+<body>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="sidebar" id="sidebar">
+        <h2>Sidebar Navigation</h2>
+        <a href="beranda.html" class="menu">
+            <img src="../assets/icon/beranda.png" alt="Beranda">
+            <span>Beranda</span>
+        </a>
+        <a href="analisis.html" class="menu">
+            <img src="../assets/icon/analisis.png" alt="Analisis">
+            <span>Analisis</span>
+        </a>
+        <a href="kategori.html" class="menu aktif">
+            <img src="../assets/icon/kategori.png" alt="Kategori">
+            <span>Kategori</span>
+        </a>
+        <a href="riwayat.html" class="menu">
+            <img src="../assets/icon/riwayat.png" alt="Riwayat">
+            <span>Riwayat</span>
+        </a>
+        <a href="profil.html" class="menu">
+            <img src="../assets/icon/profil.png" alt="Profil">
+            <span>Profil</span>
+        </a>
+        <a href="../html/login.html" class="menu keluar" id="tombolKeluar">
+            <img src="../assets/icon/keluar.png" alt="Keluar">
+            <span>Keluar</span>
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="atas">
+            <button type="button" id="tombolMenu" class="tombol-ikon">
+                <img src="../assets/icon/menu_sidebar.png" alt="Menu">
+            </button>
+        </div>
+
+        <div class="panel">
+            <h1>Tambah Transaksi Baru</h1>
+
+            <form method="post" action="#" id="formTransaksi">
+                <h2 class="label">Pilih kategori</h2>
+
+                <div class="daftar-kategori">
+                    <button type="button" class="kartu-kategori" data-kategori="Makanan / Minuman">
+                        <img src="../assets/icon/makanan.png" alt="Makanan">
+                        <span>Makanan/Minuman</span>
+                    </button>
+                    <button type="button" class="kartu-kategori" data-kategori="Transportasi">
+                        <img src="../assets/icon/bus.png" alt="Transportasi">
+                        <span>Transportasi</span>
+                    </button>
+                    <button type="button" class="kartu-kategori" data-kategori="Pendidikan">
+                        <img src="../assets/icon/pendidikan.png" alt="Pendidikan">
+                        <span>Pendidikan/Tugas</span>
+                    </button>
+                    <button type="button" class="kartu-kategori" data-kategori="Tempat Tinggal">
+                        <img src="../assets/icon/rumah.png" alt="Tempat Tinggal">
+                        <span>Tempat Tinggal</span>
+                    </button>
+                    <button type="button" class="kartu-kategori" data-kategori="Kebutuhan Lainnya">
+                        <img src="../assets/icon/lainnya.png" alt="Kebutuhan Lainnya">
+                        <span>Kebutuhan Lainnya</span>
+                    </button>
+                </div>
+
+                <div class="baris-input">
+                    <div class="grup">
+                        <label for="keterangan">Keterangan Tambahan</label>
+                        <input type="text" name="keterangan" id="keterangan" class="isian" placeholder="Misal : makan siang" required>
+                    </div>
+
+                    <div class="grup">
+                        <label for="nominal">Nominal Rupiah</label>
+                        <div class="kotak-nominal">
+                            <span>Rp</span>
+                            <input type="text" name="nominal" id="nominal" placeholder="30.000" inputmode="numeric" required>
+                        </div>
+                    </div>
+                </div>
+
+                <input type="submit" value="Simpan Transaksi">
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/penyimpanan.js"></script>
+    <script src="../js/kategori.js"></script>
+</body>
+</html>

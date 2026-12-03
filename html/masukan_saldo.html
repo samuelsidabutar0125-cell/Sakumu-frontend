@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masukkan Saldo</title>
+    <link rel="stylesheet" href="../css/masukan_saldo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bulan Baru, Semangat Baru!</h1>
+        <p class="subjudul">Yuk, kontrol keuanganmu biar dompet aman sampai akhir bulan.</p>
+
+        <form method="post" action="#" id="formSaldo">
+            <select name="bulan" id="bulan" required></select>
+            <p id="infoSaldo" class="subjudul"></p>
+
+            <label for="nominal">Masukkan nominal uang saku bulanan dari orangmu untuk mulai mencatat.</label>
+            <div class="kotak-nominal">
+                <span>Rp</span>
+                <input type="text" name="nominal" id="nominal" placeholder="3.000.000" inputmode="numeric" required>
+            </div>
+
+            <input type="submit" id="tombolSubmit" value="Mulai Catat Bulan Ini">
+        </form>
+
+        <p class="tips">
+            <img src="../assets/image/Lampu.png" alt="Tips">
+            Uang Saku bukan cuma untuk dihabiskan, tapi untuk dikelola biar rencana jalan terus.
+        </p>
+    </div>
+
+    <script src="../js/penyimpanan.js"></script>
+    <script src="../js/masukan_saldo.js"></script>
+</body>
+</html>
